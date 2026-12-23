@@ -1,0 +1,28 @@
+
+{
+  "topic": "Python Programming",
+  "questions": [
+    {
+      "question": "Which keyword is used to define a function in Python?",
+      "options": [
+        "function",
+        "def",
+        "define",
+        "fun"
+      ],
+      "correct_answer": "def",
+      "explanation": "The def keyword is used to define a function in Python."
+    },
+    {
+      "question": "Which data type is used to store True or False values?",
+      "options": [
+        "int",
+        "str",
+        "bool",
+        "float"
+      ],
+      "correct_answer": "bool",
+      "explanation": "The bool data type represents Boolean values True and False."
+    }
+  ]
+}
