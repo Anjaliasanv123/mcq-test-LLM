@@ -5,7 +5,7 @@ setup(
     name="mcq-test-with-llm",
     version="1.0.0",
     description="MCQ Test Generator using Gemini LLM",
-    author="Your Name",
+    author="Anjali Uppu",
     packages=find_packages(),
     install_requires=[
         "google-generativeai",
