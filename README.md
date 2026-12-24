@@ -20,4 +20,4 @@ type a topic and submit your answers.
 - No saved history of scores
 
 #output
-C:\Users\ADMIN\OneDrive\Pictures\Screenshots 1\Screenshot 2026-12-23 151553.png
+<img width="776" height="389" alt="Screenshot 2026-12-23 151553" src="https://github.com/user-attachments/assets/0fa8d437-f034-4b88-af5a-6af2ee8fa9cc" />
